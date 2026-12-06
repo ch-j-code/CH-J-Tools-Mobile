@@ -2,7 +2,7 @@
 
 CH-J Tools Mobile (previously SM Mobile) is a standalone Android and iOS/iPadOS edition of CH-J Tools, built with Flutter and Dart. It connects directly to servers over SSH and SFTP, without a cloud service or telemetry. The desktop application is not a dependency. An optional CH-J Account can synchronize the encrypted Vault; the app works fully without it.
 
-The project is a development **alpha**. This README describes version `0.0.6`. Back up important data and test on non-production servers first.
+The project is a development **Beta**. This README describes version `0.0.6`. Back up important data and test on non-production servers first.
 
 ## Download and beta testing
 
@@ -71,7 +71,7 @@ CH-J Tools is the separate desktop application for Windows, macOS, and Linux. Th
 | Tools | Extended diagnostics, local hashing and first-party management modules | Foreground System Monitor (Linux, Windows), Users, Hash & Checksum, TCP/ICMP ping, traceroute and HTTP/TLS checks, SSH/OpenPGP Keychain |
 | Profile exchange | Version 1 JSON and desktop CSV | Shared version 1 JSON only |
 | Vault synchronization | Optional CH-J Account (from 0.1.4) | Optional CH-J Account (from 0.0.6) |
-| Status | Beta 0.1.3; 0.1.4 in development | Development alpha 0.0.6; Google Play testing and TestFlight beta |
+| Status | Beta 0.1.3; 0.1.4 in development | Development Beta 0.0.6; Google Play testing and TestFlight beta |
 | License | CH-J Proprietary Software License 1.15 from 0.1.4 (1.14 up to 0.1.3) | CH-J Proprietary Software License 1.14 |
 | Project README | [Desktop README](https://github.com/ch-j-code/CH-J-Servermanager#readme) | [Mobile README](https://github.com/ch-j-code/SM-Mobile#readme) |
 
